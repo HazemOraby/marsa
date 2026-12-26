@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/core", "crates/config", "crates/platform", "crates/ui", "crates/app"]
 
 [workspace.package]
-version = "0.9.0"
+version = "0.9.1"
 license = "GPL-3.0-only"
 repository = "https://github.com/HazemOraby/marsa"
 edition = "2024"
