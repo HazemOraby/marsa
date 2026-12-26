@@ -1,0 +1,55 @@
+# Behaviour of the shell. Saved changes apply immediately.
+
+[effects]
+# "system" follows Windows: its animation and transparency settings, battery saver
+# and high contrast.
+motion = "system"         # "system", "full" or "reduced"
+transparency = "system"   # "system", "on" or "off"
+
+[dock]
+hide = "never"            # "never" keeps it in view and windows leave room for it,
+                          # "smart" slides it away when a window covers it
+downloads = true          # the Downloads folder; click it for the newest files
+recycle_bin = true        # drop files on it to delete them
+badges = true             # numbers of new messages on the icons
+
+[sides]
+# The space left and right of the dock.
+stats = true              # processor, memory and network; click them for Task Manager
+signature = "auto"        # "auto" is your Windows name; write any other, or "" for none
+
+[taskbar]
+# The Windows taskbar comes back as it was when the dock quits.
+# "hidden" removes it completely, together with the small icons beside its clock,
+# "auto-hide" shows it while the mouse is at the screen edge, "keep" leaves it alone.
+mode = "hidden"
+
+[topbar]
+enabled = true            # clock, battery, network and the Control Center button
+
+[search]
+hotkey = "alt+space"      # for example "ctrl+space" if another program uses this one
+web = "https://www.google.com/search?q="
+clipboard_history = true  # the last 20 copied texts, in memory only; type "clip" to see them
+
+[windows]
+alt_tab = true            # our own Alt+Tab with live previews; false brings back Windows'
+dock_previews = true      # previews when the mouse rests on an app in the dock
+win_tab = true            # Win+Tab opens Overview; false brings back Windows' Task View
+tiling = true             # Win+arrows move the active window to a half, third or quarter
+tile_gap = 8              # 0-255, space between such windows
+
+[island]
+enabled = true            # the pill in the top bar for music and volume
+
+[corners]
+# Push the mouse into a corner of the screen. Choose from "overview",
+# "control_center", "search", "show_desktop", "screenshot", "lock" and "none".
+top_left = "overview"
+top_right = "none"
+bottom_left = "none"
+bottom_right = "show_desktop"
+
+[cursor]
+style = "cyber"           # "cyber" is our own pointer, "windows" the normal one
+color = "#FF1A36"         # its glowing edge

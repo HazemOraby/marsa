@@ -1,0 +1,27 @@
+extends = "glass-dark"
+
+[material]
+glass = "lens"
+tint = "#0A1420"
+tint_opacity = 0.16
+blur = 3
+saturation = 1.35
+shine = 0.7
+corner_radius = 19
+
+[border]
+opacity = 0.5
+thickness = 1
+
+[dock]
+icon_style = "tile"
+icon_size = 40
+spacing = 10
+padding = 9
+margin_bottom = 6
+magnification = 1.75
+influence_radius = 160
+
+[motion.spring]
+stiffness = 600
+damping = 50

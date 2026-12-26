@@ -1,0 +1,19 @@
+[package]
+name = "marsa"
+description = "A light glass dock and desktop shell for Windows 11"
+build = "build.rs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+marsa-core.workspace = true
+marsa-config.workspace = true
+marsa-platform.workspace = true
+marsa-ui.workspace = true
+anyhow.workspace = true
+
+[build-dependencies]
+winresource = "0.1"

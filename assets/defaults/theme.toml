@@ -1,0 +1,38 @@
+# Appearance of the dock. Save this file and the change shows immediately.
+# If something is wrong, the dock keeps its last good look, its border turns red, and
+# right-clicking it shows the line to fix.
+
+# Starting point: "clear-glass", "glass-dark", "frosted-light" or "minimal".
+extends = "clear-glass"
+
+# Remove the # in front of a line to override that value of the starting point.
+# A line only works under its [heading], which is already active below.
+
+[material]
+# glass = "lens"          # "lens" bends the wallpaper, "frost" blurs whatever is behind
+# tint = "#0A1420"        # colour of the glass
+# tint_opacity = 0.16     # 0 = clear glass, 1 = solid colour
+# blur = 3                # 0-60, softness of the picture behind the glass
+# saturation = 1.35       # 0-3, colour strength of what is behind the glass
+# shine = 0.7             # 0-1, light on the top and the rim of the glass
+# corner_radius = 19      # 0-60
+
+[border]
+# color = "#FFFFFF"
+# opacity = 0.5          # 0-1
+# thickness = 1            # 0-4
+
+[dock]
+# icon_style = "tile"     # "tile" puts every icon on the same rounded square, or "original"
+# icon_size = 40          # 24-128
+# spacing = 10            # 0-40, gap between icons
+# padding = 9             # 0-32, gap between icons and the edge of the bar
+# margin_bottom = 6       # 0-100, gap below the bar
+# magnification = 1.75    # 1-2.5, icon size under the mouse
+# influence_radius = 160  # 40-400, how far the mouse is felt
+
+# How the icons grow when the mouse arrives. While it moves, they follow it directly.
+[motion.spring]
+# stiffness = 600         # 50-2000, higher is faster
+# damping = 50            # 4-200, lower is bouncier
+# mass = 1.0              # 0.2-5, higher is heavier

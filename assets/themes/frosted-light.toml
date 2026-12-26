@@ -1,0 +1,10 @@
+extends = "glass-dark"
+
+[material]
+tint = "#F6F6F8"
+tint_opacity = 0.6
+blur = 16
+saturation = 1.5
+
+[border]
+opacity = 0.45

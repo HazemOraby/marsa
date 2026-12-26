@@ -1,0 +1,27 @@
+[material]
+glass = "frost"
+tint = "#1C1C1E"
+tint_opacity = 0.55
+blur = 0
+saturation = 1.0
+shine = 0
+corner_radius = 22
+
+[border]
+color = "#FFFFFF"
+opacity = 0.18
+thickness = 1
+
+[dock]
+icon_style = "original"
+icon_size = 48
+spacing = 8
+padding = 8
+margin_bottom = 12
+magnification = 1.6
+influence_radius = 140
+
+[motion.spring]
+stiffness = 320
+damping = 26
+mass = 1.0

@@ -1,0 +1,18 @@
+extends = "glass-dark"
+
+[material]
+tint = "#000000"
+tint_opacity = 0.22
+corner_radius = 16
+
+[border]
+opacity = 0.08
+
+[dock]
+icon_size = 40
+padding = 6
+magnification = 1.35
+
+[motion.spring]
+stiffness = 420
+damping = 38
