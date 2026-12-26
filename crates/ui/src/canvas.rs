@@ -76,6 +76,7 @@ pub mod glyph {
     pub const HEADPHONES: char = '\u{E7F6}';
     pub const MUSIC: char = '\u{E8D6}';
     pub const CLOSE: char = '\u{E8BB}';
+    pub const POWER: char = '\u{E7E8}';
     pub const COLORS: char = '\u{E790}';
     pub const WINDOWS: char = '\u{E7C4}';
     pub const KEYBOARD: char = '\u{E765}';

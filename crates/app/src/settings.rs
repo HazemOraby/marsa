@@ -298,7 +298,7 @@ fn page_area(i: usize) -> Area {
 }
 
 fn file_area(i: usize) -> Area {
-    Area::new(12.0, SIZE.1 - 76.0 + i as f32 * 30.0, SIDE - 20.0, 28.0)
+    Area::new(12.0, SIZE.1 - 106.0 + i as f32 * 30.0, SIDE - 20.0, 28.0)
 }
 
 fn close_area() -> Area {
@@ -352,12 +352,14 @@ pub fn paint(c: &Canvas, page: Page, rows: &[Row], hovered: Option<usize>, accen
         c.text(Area::new(a.x + 38.0, a.y, a.w - 42.0, a.h), name, 13.0, *p == page, Align::Left, ink);
     }
     let version = concat!("Marsa ", env!("CARGO_PKG_VERSION"));
-    let line = Area::new(24.0, SIZE.1 - 104.0, SIDE - 36.0, 20.0);
+    let line = Area::new(24.0, SIZE.1 - 134.0, SIDE - 36.0, 20.0);
     c.text(line, version, 11.0, false, Align::Left, white(0.4));
-    for (i, name) in ["Edit config.toml", "Edit theme.toml"].iter().enumerate() {
+    let more =
+        [("Edit config.toml", glyph::DOCUMENT), ("Edit theme.toml", glyph::DOCUMENT), ("Quit Marsa", glyph::POWER)];
+    for (i, (name, sign)) in more.iter().enumerate() {
         let a = file_area(i);
-        c.glyph((a.x + 20.0, a.y + a.h / 2.0), glyph::DOCUMENT, 11.0, white(0.55));
-        c.text(Area::new(a.x + 38.0, a.y, a.w - 42.0, a.h), name, 11.5, false, Align::Left, white(0.6));
+        c.glyph((a.x + 20.0, a.y + a.h / 2.0), *sign, 11.0, white(0.6));
+        c.text(Area::new(a.x + 38.0, a.y, a.w - 42.0, a.h), name, 11.5, false, Align::Left, white(0.7));
     }
     let title = PAGES.iter().find(|p| p.0 == page).map_or("", |p| p.1);
     c.text(Area::new(SIDE + 30.0, 14.0, 300.0, 32.0), title, 17.0, true, Align::Left, WHITE);
@@ -513,7 +515,7 @@ impl Settings {
             self.panel.close()?;
             return Ok(None);
         }
-        for (i, command) in [Command::SettingsEdit, Command::ThemeEdit].into_iter().enumerate() {
+        for (i, command) in [Command::SettingsEdit, Command::ThemeEdit, Command::Quit].into_iter().enumerate() {
             if file_area(i).contains(p) {
                 self.panel.close()?;
                 return Ok(Some(Change::Run(command)));

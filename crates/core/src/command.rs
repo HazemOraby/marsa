@@ -67,7 +67,7 @@ pub const COMMANDS: &[CommandInfo] = &[
     info(Command::EmptyBin, "system.empty_bin", "Empty Recycle Bin", "trash delete", true),
     info(Command::Restart, "system.restart", "Restart", "reboot", true),
     info(Command::ShutDown, "system.shut_down", "Shut down", "power off", true),
-    info(Command::Quit, "app.quit", "Quit the dock", "exit close shell", false),
+    info(Command::Quit, "app.quit", "Quit Marsa", "exit close dock shell", false),
 ];
 
 /// The few that belong in the dock's own menu.

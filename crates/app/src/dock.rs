@@ -374,9 +374,14 @@ impl Dock {
                     self.launch(i);
                 }
             }
-            Event::ContextMenu { x, .. } => {
+            Event::ContextMenu { x, y } => {
                 self.held = None;
-                let app = self.pose.icon_at(x as f32).map(|i| self.items[i].app.path.clone());
+                // Only the icons themselves: everything between them is the glass.
+                let on = |place: &(f32, f32)| {
+                    let r = self.layout.icon_rect(*place, 0.0);
+                    (r.x..r.x + r.w).contains(&x) && (r.y..r.y + r.h).contains(&y)
+                };
+                let app = self.pose.icons.iter().position(on).map(|i| self.items[i].app.path.clone());
                 self.menu = Some(app);
                 self.present()?;
             }

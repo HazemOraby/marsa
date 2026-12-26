@@ -45,13 +45,13 @@ Requires Windows 11 23H2 or newer, 64-bit.
 2. Start `marsa.exe`. The program is not signed, so Windows SmartScreen may warn about it.
    Choose *More info*, then *Run anyway*, or build it yourself as described below.
 
-To remove it, right-click the glass of the dock, choose *Quit the dock*, and delete the
+To remove it, open Settings with the gear in the top bar, choose *Quit Marsa*, and delete the
 folder. If you had switched on *Start with Windows*, switch it off first.
 
 ## Good to know
 
-- Right-click an icon for its windows, recent files and more. Right-click the glass for
-  Settings and Quit.
+- Right-click an icon for its windows, recent files and more. Right-click between two
+  icons for Settings and Quit.
 - While it runs, the taskbar of Windows is gone, together with the small icons beside its
   clock. Settings can bring it back at the edge of the screen or for good. The Windows key
   still opens Start.

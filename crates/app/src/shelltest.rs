@@ -507,6 +507,15 @@ pub fn script(back_after: u128) -> Script {
             }
             25 => {
                 out.check(!shell.menu.panel.window.is_visible(), "Escape closes the menu");
+                if shell.dock.pose.icons.len() > 1 {
+                    let d = &mut shell.dock;
+                    let x = ((d.pose.icons[0].0 + d.pose.icons[1].0) / 2.0) as i32;
+                    let y = (d.layout.icon_bottom - d.layout.icon_base / 2.0) as i32;
+                    d.ignore_mouse = false;
+                    d.handle(Event::ContextMenu { x, y })?;
+                    d.ignore_mouse = true;
+                    out.check(d.menu.take() == Some(None), "A right click between two icons is for the dock itself");
+                }
                 let shown = shell.sides.shown();
                 out.check(shown == (true, true), format!("Numbers and signature beside the dock: {shown:?}"));
                 let r = shell.sides.reading;
